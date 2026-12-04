@@ -8,4 +8,4 @@ A simple console application (CLI) written in Python, allowing you to quickly ch
 ## Development Ideas (TODO)
 Retrieving current live data (web scraping / API) instead of a static dictionary.
 
-**date:** 21.08.2025ss
+**date:** 21.08.2025 
